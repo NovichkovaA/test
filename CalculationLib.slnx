@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ConsoleApp9/ConsoleApp9.csproj" />
+  <Project Path="CalculationLib.csproj" />
+</Solution>
